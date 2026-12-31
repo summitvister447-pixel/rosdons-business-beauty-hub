@@ -20,16 +20,16 @@ const catalogue = [
     label:'HOUSEHOLD',
     photo:'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?w=700',
     products:[
-      'Kitchen Storage Set',
-      'Non-Stick Cooking Pots',
-      'Kitchen Knife Set',
-      'Food Storage Containers',
-      'Electric Kettle',
-      'Kitchen Organiser',
-      'Dinner Plate Set',
-      'Water Bottle Collection',
-      'Food Flask',
-      'Household Cleaning Tools'
+      "Stainless Steel Cooking Pot Set",
+      "Non-Stick Frying Pan",
+      "Glass Food Storage Jars",
+      "Electric Water Kettle",
+      "Four-Piece Dinner Set",
+      "Kitchen Knife Collection",
+      "Plastic Food Container Set",
+      "Insulated Water Flask",
+      "Dish Draining Rack",
+      "Kitchen Spice Rack"
     ]
   },
   {
@@ -37,16 +37,16 @@ const catalogue = [
     label:'FASHION',
     photo:'https://images.unsplash.com/photo-1483985988355-763728e1935b?w=700',
     products:[
-      'Ladies Casual Outfit',
-      'Men’s Smart Casual Outfit',
-      'Ladies Two-Piece Set',
-      'Men’s Polo Shirts',
-      'Ladies Dresses',
-      'Men’s T-Shirts',
-      'Ladies Nightwear',
-      'Men’s Trousers',
-      'Ladies Sleepwear',
-      'Fashion Co-Ord Sets'
+      "Ladies Floral Maxi Dress",
+      "Men’s Classic Polo Shirt",
+      "Ladies Two-Piece Trouser Set",
+      "Men’s Slim-Fit Trousers",
+      "Ladies Casual Blouse",
+      "Men’s Short-Sleeve Shirt",
+      "Ladies Denim Jacket",
+      "Men’s Traditional Wear",
+      "Ladies Satin Nightdress",
+      "Unisex Casual Tracksuit"
     ]
   },
   {
@@ -54,16 +54,16 @@ const catalogue = [
     label:'BAGS',
     photo:'https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=700',
     products:[
-      'Elegant Handbag',
-      'Classic Shoulder Bag',
-      'Ladies Tote Bag',
-      'Mini Fashion Handbag',
-      'Crossbody Bag',
-      'Office Handbag',
-      'Travel Duffel Bag',
-      'Backpack Collection',
-      'Evening Clutch Bag',
-      'Fashion Purse'
+      "Structured Leather-Style Handbag",
+      "Ladies Quilted Shoulder Bag",
+      "Large Everyday Tote Bag",
+      "Mini Top-Handle Handbag",
+      "Adjustable Crossbody Bag",
+      "Ladies Office Work Bag",
+      "Travel Weekend Duffel Bag",
+      "Multi-Compartment Backpack",
+      "Evening Party Clutch",
+      "Compact Ladies Wallet"
     ]
   },
   {
@@ -71,16 +71,16 @@ const catalogue = [
     label:'FOOTWEAR',
     photo:'https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=700',
     products:[
-      'Classic Sneakers',
-      'Ladies High Heels',
-      'Ladies Flat Shoes',
-      'Men’s Formal Shoes',
-      'Casual Slippers',
-      'Fashion Sandals',
-      'Ladies Wedges',
-      'Men’s Casual Sneakers',
-      'Ladies Slides',
-      'Fashion Loafers'
+      "Classic White Sneakers",
+      "Ladies Block-Heel Shoes",
+      "Ladies Ballet Flats",
+      "Men’s Leather-Style Loafers",
+      "Comfortable House Slippers",
+      "Ladies Strappy Sandals",
+      "Ladies Wedge Sandals",
+      "Men’s Lace-Up Casual Shoes",
+      "Ladies Slide Sandals",
+      "Men’s Formal Oxford Shoes"
     ]
   },
   {
@@ -88,16 +88,16 @@ const catalogue = [
     label:'HAIR COLLECTION',
     photo:'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=700',
     products:[
-      'Luxury Human Hair Wig',
-      'Straight Hair Wig',
-      'Curly Hair Wig',
-      'Body Wave Wig',
-      'Braiding Attachment',
-      'Crochet Hair',
-      'Ponytail Extension',
-      'Hair Bundles',
-      'Braided Wig',
-      'Hair Accessories'
+      "Long Straight Human Hair Wig",
+      "Short Bob Hair Wig",
+      "Deep Curly Hair Wig",
+      "Body Wave Hair Wig",
+      "Long Braiding Attachment",
+      "Crochet Braid Hair",
+      "Drawstring Ponytail Extension",
+      "Human Hair Bundle Set",
+      "Pre-Stretched Braiding Hair",
+      "Decorative Hair Accessory Set"
     ]
   },
   {
@@ -105,16 +105,16 @@ const catalogue = [
     label:'FRAGRANCE',
     photo:'https://images.unsplash.com/photo-1541643600914-78b084683601?w=700',
     products:[
-      'Signature Perfume',
-      'Ladies Perfume',
-      'Men’s Perfume',
-      'Body Mist Collection',
-      'Luxury Fragrance Set',
-      'Pocket Perfume',
-      'Perfume Gift Set',
-      'Floral Fragrance',
-      'Fresh Body Spray',
-      'Fragrance Collection'
+      "Classic Eau de Parfum",
+      "Floral Ladies Perfume",
+      "Fresh Men’s Fragrance",
+      "Refreshing Body Mist",
+      "Luxury Perfume Gift Collection",
+      "Travel-Size Pocket Perfume",
+      "Three-Piece Fragrance Set",
+      "Sweet Vanilla Fragrance",
+      "Fresh Citrus Body Spray",
+      "Woody Scent Perfume"
     ]
   },
   {
@@ -122,16 +122,16 @@ const catalogue = [
     label:'SKINCARE',
     photo:'https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700',
     products:[
-      'Daily Face Cleanser',
-      'Moisturising Body Lotion',
-      'Facial Moisturiser',
-      'Body Cream',
-      'Face Serum',
-      'Sunscreen',
-      'Body Scrub',
-      'Lip Care Collection',
-      'Facial Toner',
-      'Beauty Care Set'
+      "Gentle Daily Face Wash",
+      "Hydrating Body Lotion",
+      "Daily Facial Moisturiser",
+      "Nourishing Body Cream",
+      "Hydrating Face Serum",
+      "Daily Sunscreen Lotion",
+      "Exfoliating Body Scrub",
+      "Moisturising Lip Balm",
+      "Refreshing Facial Toner",
+      "Complete Skincare Gift Set"
     ]
   },
   {
@@ -139,16 +139,16 @@ const catalogue = [
     label:'HOME CARE',
     photo:'https://images.unsplash.com/photo-1585421514738-01798e348b17?w=700',
     products:[
-      'Liquid Laundry Detergent',
-      'Washing Powder',
-      'Bathing Soap Collection',
-      'Dishwashing Liquid',
-      'Multipurpose Cleaner',
-      'Fabric Softener',
-      'Toilet Cleaning Supplies',
-      'Hand Wash',
-      'Laundry Soap',
-      'Household Cleaning Set'
+      "Liquid Laundry Detergent",
+      "Automatic Washing Powder",
+      "Antibacterial Bathing Soap",
+      "Concentrated Dishwashing Liquid",
+      "Multipurpose Surface Cleaner",
+      "Fabric Softener",
+      "Toilet Bowl Cleaner",
+      "Liquid Hand Wash",
+      "Laundry Bar Soap",
+      "Household Cleaning Brush Set"
     ]
   },
   {
@@ -156,16 +156,16 @@ const catalogue = [
     label:'GIFT COLLECTION',
     photo:'https://images.unsplash.com/photo-1513883049090-d0b7439799bf?w=700',
     products:[
-      'Luxury Gift Hamper',
-      'Birthday Gift Package',
-      'Romantic Gift Box',
-      'Corporate Gift Package',
-      'Beauty Gift Basket',
-      'Perfume Gift Set',
-      'Celebration Gift Box',
-      'Personalised Gift Package',
-      'Surprise Gift Hamper',
-      'Special Occasion Gift Set'
+      "Luxury Birthday Gift Hamper",
+      "Personalised Birthday Gift Box",
+      "Romantic Celebration Gift Set",
+      "Corporate Appreciation Hamper",
+      "Beauty Essentials Gift Basket",
+      "Perfume and Accessories Gift Box",
+      "Wedding Celebration Gift Package",
+      "Personalised Gift Basket",
+      "Chocolate and Treats Hamper",
+      "Special Occasion Gift Collection"
     ]
   },
   {
@@ -173,16 +173,16 @@ const catalogue = [
     label:'RESIN COLLECTION',
     photo:'https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?w=700',
     products:[
-      'Decorative Resin Souvenir',
-      'Personalised Resin Keyholder',
-      'Resin Name Plate',
-      'Resin Photo Frame',
-      'Resin Desk Decoration',
-      'Custom Resin Keepsake',
-      'Resin Jewellery Tray',
-      'Decorative Resin Coaster',
-      'Resin Gift Ornament',
-      'Personalised Keepsake'
+      "Decorative Resin Keyholders",
+      "Personalised Resin Name Plaque",
+      "Custom Resin Photo Frame",
+      "Resin Jewellery Storage Tray",
+      "Decorative Resin Coaster Set",
+      "Resin Desk Name Ornament",
+      "Personalised Resin Keepsake",
+      "Resin Serving Tray",
+      "Decorative Resin Flower Ornament",
+      "Custom Resin Gift Piece"
     ]
   }
 ];
