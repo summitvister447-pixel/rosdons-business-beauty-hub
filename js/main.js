@@ -18,7 +18,7 @@ const catalogue = [
   {
     category:'household',
     label:'HOUSEHOLD',
-    photo:'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?w=700',
+    photo:'assets/images/household.jpg',
     products:[
       "Stainless Steel Cooking Pot Set",
       "Non-Stick Frying Pan",
@@ -35,7 +35,7 @@ const catalogue = [
   {
     category:'fashion',
     label:'FASHION',
-    photo:'https://images.unsplash.com/photo-1483985988355-763728e1935b?w=700',
+    photo:'assets/images/fashion.jpg',
     products:[
       "Ladies Floral Maxi Dress",
       "Men’s Classic Polo Shirt",
@@ -52,7 +52,7 @@ const catalogue = [
   {
     category:'bags',
     label:'BAGS',
-    photo:'https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=700',
+    photo:'assets/images/bags.jpg',
     products:[
       "Structured Leather-Style Handbag",
       "Ladies Quilted Shoulder Bag",
@@ -69,7 +69,7 @@ const catalogue = [
   {
     category:'shoes',
     label:'FOOTWEAR',
-    photo:'https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=700',
+    photo:'assets/images/shoes.jpg',
     products:[
       "Classic White Sneakers",
       "Ladies Block-Heel Shoes",
@@ -86,7 +86,7 @@ const catalogue = [
   {
     category:'hair',
     label:'HAIR COLLECTION',
-    photo:'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=700',
+    photo:'assets/images/hair.jpg',
     products:[
       "Long Straight Human Hair Wig",
       "Short Bob Hair Wig",
@@ -103,7 +103,7 @@ const catalogue = [
   {
     category:'fragrance',
     label:'FRAGRANCE',
-    photo:'https://images.unsplash.com/photo-1541643600914-78b084683601?w=700',
+    photo:'assets/images/fragrance.jpg',
     products:[
       "Classic Eau de Parfum",
       "Floral Ladies Perfume",
@@ -120,7 +120,7 @@ const catalogue = [
   {
     category:'skincare',
     label:'SKINCARE',
-    photo:'https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700',
+    photo:'assets/images/skincare.jpg',
     products:[
       "Gentle Daily Face Wash",
       "Hydrating Body Lotion",
@@ -137,7 +137,7 @@ const catalogue = [
   {
     category:'cleaning',
     label:'HOME CARE',
-    photo:'https://images.unsplash.com/photo-1585421514738-01798e348b17?w=700',
+    photo:'assets/images/cleaning.jpg',
     products:[
       "Liquid Laundry Detergent",
       "Automatic Washing Powder",
@@ -154,7 +154,7 @@ const catalogue = [
   {
     category:'gifts',
     label:'GIFT COLLECTION',
-    photo:'https://images.unsplash.com/photo-1513883049090-d0b7439799bf?w=700',
+    photo:'assets/images/gifts.jpg',
     products:[
       "Luxury Birthday Gift Hamper",
       "Personalised Birthday Gift Box",
@@ -171,7 +171,7 @@ const catalogue = [
   {
     category:'souvenirs',
     label:'RESIN COLLECTION',
-    photo:'https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?w=700',
+    photo:'assets/images/souvenirs.jpg',
     products:[
       "Decorative Resin Keyholders",
       "Personalised Resin Name Plaque",
