@@ -18,7 +18,7 @@ const catalogue = [
   {
     category:'household',
     label:'HOUSEHOLD',
-    photo:'kitchen home utensils',
+    photo:'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?w=700',
     products:[
       'Kitchen Storage Set',
       'Non-Stick Cooking Pots',
@@ -35,7 +35,7 @@ const catalogue = [
   {
     category:'fashion',
     label:'FASHION',
-    photo:'fashion clothing outfits',
+    photo:'https://images.unsplash.com/photo-1483985988355-763728e1935b?w=700',
     products:[
       'Ladies Casual Outfit',
       'Men’s Smart Casual Outfit',
@@ -52,7 +52,7 @@ const catalogue = [
   {
     category:'bags',
     label:'BAGS',
-    photo:'luxury fashion handbags',
+    photo:'https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=700',
     products:[
       'Elegant Handbag',
       'Classic Shoulder Bag',
@@ -69,7 +69,7 @@ const catalogue = [
   {
     category:'shoes',
     label:'FOOTWEAR',
-    photo:'fashion shoes footwear',
+    photo:'https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=700',
     products:[
       'Classic Sneakers',
       'Ladies High Heels',
@@ -86,7 +86,7 @@ const catalogue = [
   {
     category:'hair',
     label:'HAIR COLLECTION',
-    photo:'wigs hair extensions',
+    photo:'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=700',
     products:[
       'Luxury Human Hair Wig',
       'Straight Hair Wig',
@@ -103,7 +103,7 @@ const catalogue = [
   {
     category:'fragrance',
     label:'FRAGRANCE',
-    photo:'perfume fragrance bottles',
+    photo:'https://images.unsplash.com/photo-1541643600914-78b084683601?w=700',
     products:[
       'Signature Perfume',
       'Ladies Perfume',
@@ -120,7 +120,7 @@ const catalogue = [
   {
     category:'skincare',
     label:'SKINCARE',
-    photo:'skincare beauty products',
+    photo:'https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700',
     products:[
       'Daily Face Cleanser',
       'Moisturising Body Lotion',
@@ -137,7 +137,7 @@ const catalogue = [
   {
     category:'cleaning',
     label:'HOME CARE',
-    photo:'soap detergent cleaning products',
+    photo:'https://images.unsplash.com/photo-1585421514738-01798e348b17?w=700',
     products:[
       'Liquid Laundry Detergent',
       'Washing Powder',
@@ -154,7 +154,7 @@ const catalogue = [
   {
     category:'gifts',
     label:'GIFT COLLECTION',
-    photo:'luxury gift hamper packaging',
+    photo:'https://images.unsplash.com/photo-1513883049090-d0b7439799bf?w=700',
     products:[
       'Luxury Gift Hamper',
       'Birthday Gift Package',
@@ -171,7 +171,7 @@ const catalogue = [
   {
     category:'souvenirs',
     label:'RESIN COLLECTION',
-    photo:'resin crafts decorative souvenirs',
+    photo:'https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?w=700',
     products:[
       'Decorative Resin Souvenir',
       'Personalised Resin Keyholder',
@@ -235,7 +235,7 @@ function renderProducts() {
 
       <div class="product-image">
         <img
-          src="https://loremflickr.com/700/850/${encodeURIComponent(product.photo)}?lock=${product.number}"
+          src="${product.photo}"
           alt="${product.name}"
           loading="lazy"
           onerror="this.style.display='none'"
